@@ -26,3 +26,8 @@ A form to create events (it'll get a redesign soon)!
 
 ![Events by User](http://puu.sh/g6FVC/bd4734a262.png)
 Want to find events made by a specific user, no problem!
+
+***
+![Event](http://puu.sh/g6I5L/e9469611ce.png)
+
+And finally, the event itself.
