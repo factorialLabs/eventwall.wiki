@@ -1,6 +1,6 @@
 A collection of pre-alpha preview screenshots!
 
-![Landing Page](http://puu.sh/g6Fmx/74f891ae45.jpg)
+![Landing Page](http://puu.sh/gpJGQ/a110377ea7.jpg)
 The landing page for EventWall - a temporary photo until we get a new one!
 
 ***
@@ -18,8 +18,8 @@ Moving onwards now, you can see events by category - these are FEDS's (student u
 ***
 
 
-![Event Form](http://puu.sh/g6FRt/a6ea3d18e5.png)
-A form to create events (it'll get a redesign soon)!
+![Event Form](http://puu.sh/gpJJa/27b59824a2.png)
+A form to create events!
 
 ***
 
